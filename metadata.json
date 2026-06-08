@@ -1,0 +1,6 @@
+{
+  "name": "Go Terminal & Builder",
+  "description": "An interactive Linux bash terminal emulator and Go language editor, builder, and runner with cloud-compilation options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
